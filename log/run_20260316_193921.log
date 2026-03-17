@@ -1,0 +1,6 @@
+[2026-03-16 19:39:21] Launcher entered main().
+2026-03-16 19:39:21,002 | INFO | __main__ | Project root = E:\test\test1\test
+2026-03-16 19:39:21,002 | INFO | __main__ | Python = c:\Users\19889\.conda\envs\pytorch\pythonw.exe
+2026-03-16 19:39:21,117 | INFO | __main__ | Starting application.
+2026-03-16 19:39:21,758 | INFO | app.bootstrap | Starting structured GUI application.
+2026-03-16 19:44:39,682 | INFO | __main__ | Application exited with code 0
